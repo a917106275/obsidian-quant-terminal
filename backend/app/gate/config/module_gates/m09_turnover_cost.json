@@ -1,0 +1,9 @@
+{
+  "module_id": "m09_turnover_cost",
+  "name": "换手成本",
+  "gates": [
+    {"check_id": "turnover_ceiling", "metric": "年换手", "operator": "<=", "threshold": 20.0, "desc": "年换手≤上限"},
+    {"check_id": "cost_model_acc", "metric": "成本模型误差", "operator": "<=", "threshold": 0.001, "desc": "成本误差≤容差"},
+    {"check_id": "trade_freq", "metric": "交易频率", "operator": "<=", "threshold": 0.5, "desc": "频率可控"}
+  ]
+}

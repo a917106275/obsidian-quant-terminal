@@ -1,0 +1,10 @@
+{
+  "module_id": "m07_risk_control",
+  "name": "风控保护",
+  "gates": [
+    {"check_id": "stop_loss_true", "metric": "止损回撤差", "operator": "<=", "threshold": 0.05, "desc": "止损回撤差≤容差"},
+    {"check_id": "max_dd", "metric": "最大回撤", "operator": ">=", "threshold": -0.30, "desc": "回撤≤目标（-30%）"},
+    {"check_id": "var_pressure", "metric": "VaR压力", "operator": ">=", "threshold": -0.20, "desc": "压力尾部有兜底"},
+    {"check_id": "black_swan", "metric": "黑天鹅兜底", "operator": "==", "threshold": true, "desc": "黑天鹅有兜底"}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "module_id": "m04_timing",
+  "name": "择时过滤",
+  "gates": [
+    {"check_id": "timing_winrate", "metric": "择时胜率", "operator": ">=", "threshold": 0.5, "desc": "择时胜率达标"},
+    {"check_id": "drawdown_avoid", "metric": "回撤规避率", "operator": ">=", "threshold": 0.5, "desc": "回撤规避率达标"},
+    {"check_id": "switch_freq", "metric": "切换频率", "operator": "<=", "threshold": 0.3, "desc": "切换不过频"},
+    {"check_id": "rel_excess", "metric": "相对满仓超额", "operator": ">", "threshold": 0.0, "desc": "相对满仓超额>0"}
+  ]
+}

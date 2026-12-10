@@ -1,0 +1,10 @@
+{
+  "module_id": "m05_trade_rule",
+  "name": "买卖规则",
+  "gates": [
+    {"check_id": "t1_comply", "metric": "T+1", "operator": "==", "threshold": true, "desc": "T+1 合规"},
+    {"check_id": "limit_band", "metric": "涨跌停成交", "operator": "==", "threshold": true, "desc": "涨停不按涨停价成交"},
+    {"check_id": "slippage", "metric": "滑点", "operator": ">=", "threshold": 0.001, "desc": "成本真实"},
+    {"check_id": "capacity", "metric": "容量", "operator": ">=", "threshold": 0.0, "desc": "容量达标"}
+  ]
+}

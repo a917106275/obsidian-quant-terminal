@@ -1,0 +1,13 @@
+{
+  "module_id": "m12_multi_strategy",
+  "name": "多策略配置",
+  "gates": [
+    {"check_id": "strat_gate", "metric": "策略自身已验证", "operator": "==", "threshold": true, "desc": "入组合策略自身已验证"},
+    {"check_id": "strat_corr", "metric": "两两相关性", "operator": "<", "threshold": 0.5, "desc": "|corr|<0.5"},
+    {"check_id": "strat_riskparity", "metric": "集中度", "operator": "<=", "threshold": 0.5, "desc": "集中度≤上限"},
+    {"check_id": "strat_rebal", "metric": "再平衡净正", "operator": ">", "threshold": 0.0, "desc": "再平衡成本<增益"},
+    {"check_id": "port_ddguard", "metric": "组合回撤", "operator": ">=", "threshold": -0.30, "desc": "组合回撤≤目标"},
+    {"check_id": "port_circuit", "metric": "组合熔断", "operator": "==", "threshold": true, "desc": "熔断生效"},
+    {"check_id": "port_overfit", "metric": "组合PBO", "operator": "<", "threshold": 0.25, "desc": "组合级PBO<0.25"}
+  ]
+}

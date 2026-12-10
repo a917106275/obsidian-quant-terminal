@@ -1,0 +1,29 @@
+# ===== 敏感配置：严禁提交 =====
+.env
+*.env
+!.env.example
+
+# ===== 数据文件：体积大，只留说明 =====
+data/*.duckdb
+data/*.duckdb.wal
+data/factor_source/*
+!data/README.md
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ===== 运行产物 =====
+logs/
+*.log
+*.jsonl
+*.bak
+*.bak_*
+
+# ===== 系统 / 编辑器 =====
+.DS_Store
+.idea/
+.vscode/

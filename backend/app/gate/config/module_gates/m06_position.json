@@ -1,0 +1,9 @@
+{
+  "module_id": "m06_position",
+  "name": "仓位管理",
+  "gates": [
+    {"check_id": "pos_deviation", "metric": "仓位偏离", "operator": "<=", "threshold": 0.05, "desc": "偏离≤容差"},
+    {"check_id": "concentration", "metric": "集中度", "operator": "<=", "threshold": 0.3, "desc": "集中度≤上限"},
+    {"check_id": "leverage", "metric": "杠杆", "operator": "<=", "threshold": 1.0, "desc": "杠杆合规"}
+  ]
+}

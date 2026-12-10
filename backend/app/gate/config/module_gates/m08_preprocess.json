@@ -1,0 +1,9 @@
+{
+  "module_id": "m08_preprocess",
+  "name": "预处理",
+  "gates": [
+    {"check_id": "normalize_no_lookahead", "metric": "未来泄漏", "operator": "==", "threshold": 0, "desc": "标准化不引未来"},
+    {"check_id": "outlier_ok", "metric": "极值处理", "operator": ">=", "threshold": 0.0, "desc": "极值处理合理"},
+    {"check_id": "missing_ok", "metric": "缺失处理", "operator": ">=", "threshold": 0.0, "desc": "缺失处理合理"}
+  ]
+}

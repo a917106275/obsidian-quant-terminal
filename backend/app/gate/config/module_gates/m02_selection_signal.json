@@ -1,0 +1,10 @@
+{
+  "module_id": "m02_selection_signal",
+  "name": "选股信号",
+  "gates": [
+    {"check_id": "ic_stability", "metric": "IC", "operator": ">=", "threshold": 0.03, "desc": "IC≥0.03 均值且单调", "window": "近1月/近3月/近1年"},
+    {"check_id": "ir_min", "metric": "IR", "operator": ">=", "threshold": 0.3, "desc": "IR≥0.3"},
+    {"check_id": "coverage", "metric": "覆盖率", "operator": ">=", "threshold": 0.8, "desc": "覆盖≥0.8"},
+    {"check_id": "crowding", "metric": "拥挤度", "operator": "<", "threshold": 0.5, "desc": "拥挤<0.5"}
+  ]
+}

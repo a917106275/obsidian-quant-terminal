@@ -1,0 +1,10 @@
+{
+  "module_id": "m03_selection_logic",
+  "name": "选股逻辑",
+  "gates": [
+    {"check_id": "list_score_consistency", "metric": "名单一致性", "operator": "==", "threshold": 1.0, "desc": "名单一致性=100%"},
+    {"check_id": "concentration", "metric": "集中度", "operator": "<=", "threshold": 0.3, "desc": "集中度≤上限"},
+    {"check_id": "turnover", "metric": "换手率", "operator": "<=", "threshold": 0.5, "desc": "换手可控"},
+    {"check_id": "stability", "metric": "稳定性", "operator": ">=", "threshold": 0.5, "desc": "名单稳定"}
+  ]
+}

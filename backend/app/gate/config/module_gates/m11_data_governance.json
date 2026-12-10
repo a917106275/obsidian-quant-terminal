@@ -1,0 +1,14 @@
+{
+  "module_id": "m11_data_governance",
+  "name": "数据治理",
+  "gates": [
+    {"check_id": "source_whitelist", "metric": "数据源白名单", "operator": "∈", "threshold": "白名单集", "desc": "数据源合规"},
+    {"check_id": "price_dualtrack", "metric": "价格双轨", "operator": "==", "threshold": "前复权算信号/不复权算现金", "desc": "复权口径正确"},
+    {"check_id": "lookahead", "metric": "未来函数", "operator": "==", "threshold": 0, "desc": "无未来函数"},
+    {"check_id": "pit_align", "metric": "PIT时点对齐", "operator": "==", "threshold": 0, "desc": "PIT 合规"},
+    {"check_id": "survival", "metric": "存活偏差", "operator": "==", "threshold": 0, "desc": "无存活偏差"},
+    {"check_id": "dirty_rate", "metric": "脏数据率", "operator": "<", "threshold": 0.02, "desc": "脏数据率<2%"},
+    {"check_id": "freshness", "metric": "新鲜度", "operator": ">=", "threshold": "目标时滞", "desc": "数据新鲜"},
+    {"check_id": "auto_ingest", "metric": "增量幂等", "operator": "==", "threshold": "idempotent", "desc": "增量入库幂等"}
+  ]
+}

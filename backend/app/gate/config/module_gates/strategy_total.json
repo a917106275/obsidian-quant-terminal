@@ -1,0 +1,8 @@
+{
+  "module_id": "strategy_total",
+  "name": "策略总闸",
+  "gates": [
+    {"check_id": "all_gates_pass", "metric": "整体判定", "operator": "==", "threshold": "pass", "desc": "三级闸门+模块闸门整体通过"},
+    {"check_id": "lifecycle_comply", "metric": "生命周期合规", "operator": "==", "threshold": true, "desc": "状态流转合规"}
+  ]
+}

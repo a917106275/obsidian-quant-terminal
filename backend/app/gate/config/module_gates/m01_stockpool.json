@@ -1,0 +1,10 @@
+{
+  "module_id": "m01_stockpool",
+  "name": "股票池",
+  "gates": [
+    {"check_id": "st_remove", "metric": "ST/退市/停牌剔除", "operator": "==", "threshold": 0, "desc": "剔除残留=0"},
+    {"check_id": "liquidity", "metric": "流动性", "operator": ">=", "threshold": 1000000, "desc": "流动性≥门槛"},
+    {"check_id": "mktcap_min", "metric": "市值门槛", "operator": ">=", "threshold": 0, "desc": "市值≥门槛"},
+    {"check_id": "survival_clean", "metric": "存活偏差", "operator": "==", "threshold": 0, "desc": "无存活偏差"}
+  ]
+}

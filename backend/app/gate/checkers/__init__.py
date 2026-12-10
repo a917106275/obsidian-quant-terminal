@@ -1,0 +1,1 @@
+"""checkers 包 — 可插拔 check 单元"""

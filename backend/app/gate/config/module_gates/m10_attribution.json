@@ -1,0 +1,8 @@
+{
+  "module_id": "m10_attribution",
+  "name": "绩效归因",
+  "gates": [
+    {"check_id": "attribution_residual", "metric": "归因残差", "operator": "<=", "threshold": 0.05, "desc": "残差≤容差"},
+    {"check_id": "return_close", "metric": "收益闭环误差", "operator": "<=", "threshold": 0.05, "desc": "收益=选股+择时+成本闭环"}
+  ]
+}
